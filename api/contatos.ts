@@ -1,5 +1,7 @@
 import type { VercelRequest, VercelResponse } from '@vercel/node'
 
+import { notificarLead } from '../lib/email'
+
 const LUVIK_URL = 'https://services.luvik.com.br/api/v1/contacts'
 const EMAIL_REGEX = /^[^\s@]+@[^\s@]+\.[^\s@]+$/
 const DISTRIBUIDORAS = ['Copel', 'Outra']
@@ -114,9 +116,13 @@ export default async function handler(req: VercelRequest, res: VercelResponse) {
 
     const ok = await registrarNoLuvik(dados, apiKey)
 
+    console.log('Registro no Luvik', ok ? 'bem-sucedido' : 'falhou')
+
     if (!ok) {
         return res.status(502).json({ erro: 'Não foi possível registrar a solicitação' })
     }
+
+    await notificarLead(dados)
 
     return res.status(200).json({ sucesso: true })
 }
