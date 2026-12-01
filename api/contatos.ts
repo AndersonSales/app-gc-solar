@@ -108,7 +108,12 @@ export default async function handler(req: VercelRequest, res: VercelResponse) {
         return res.status(400).json({ erro: 'Dados inválidos', campos: camposInvalidos })
     }
 
+    console.log('Recebido contato', dados)
+
     const apiKey = process.env.API_KEY
+    console.log('API_KEY', apiKey ? 'configurada' : 'não configurada')
+
+
     if (!apiKey) {
         console.error('API_KEY não configurada')
         return res.status(500).json({ erro: 'Serviço indisponível no momento' })
