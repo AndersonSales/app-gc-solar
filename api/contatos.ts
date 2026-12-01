@@ -30,6 +30,7 @@ function somenteDigitos(valor: string): string {
 
 async function registrarNoLuvik(dados: Dados, apiKey: string): Promise<boolean> {
     try {
+        console.log('Enviando dados para o Luvik...')
         const resposta = await fetch(LUVIK_URL, {
             method: 'POST',
             headers: {
@@ -111,8 +112,6 @@ export default async function handler(req: VercelRequest, res: VercelResponse) {
     console.log('Recebido contato', dados)
 
     const apiKey = process.env.API_KEY
-    console.log('API_KEY', apiKey ? 'configurada' : 'não configurada')
-
 
     if (!apiKey) {
         console.error('API_KEY não configurada')
@@ -120,8 +119,6 @@ export default async function handler(req: VercelRequest, res: VercelResponse) {
     }
 
     const ok = await registrarNoLuvik(dados, apiKey)
-
-    console.log('Registro no Luvik', ok ? 'bem-sucedido' : 'falhou')
 
     if (!ok) {
         return res.status(502).json({ erro: 'Não foi possível registrar a solicitação' })
