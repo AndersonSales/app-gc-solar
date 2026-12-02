@@ -195,8 +195,5 @@ export default async function handler(req: VercelRequest, res: VercelResponse) {
 
     await notificarLead(dados)
 
-    // Log de sucesso para monitoramento
-    console.log('Solicitação registrada com sucesso:', dados)
-
     return res.status(200).json({ sucesso: true })
 }
