@@ -103,7 +103,7 @@ export default function Footer() {
     const ano = new Date().getFullYear()
 
     return (
-        <footer className="bg-gray-900 px-6 pb-24 pt-14 text-gray-300 sm:pb-10">
+        <footer className="bg-gray-900 px-6 pb-44 pt-14 text-gray-300 sm:pb-36">
             <div className="mx-auto max-w-5xl">
                 <div className="grid gap-10 md:grid-cols-2">
                     <div>

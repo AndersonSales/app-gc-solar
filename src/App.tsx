@@ -30,6 +30,7 @@ import Depoimentos from './components/sections/Depoimentos'
 import Orcamento from './components/sections/Orcamento'
 import Servicos from './components/sections/Servicos'
 import Sobre from './components/sections/Sobre'
+import FloatingActions from './components/ui/FloatingActions'
 
 import WhatsappButton from './components/ui/WhatsappButton'
 
@@ -52,7 +53,7 @@ export default function App() {
         <Depoimentos />
         <Contato />
         <Footer />
-        <WhatsappButton />
+        <FloatingActions />        
       </main>
     </div>
   )
