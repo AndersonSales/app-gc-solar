@@ -1,6 +1,7 @@
 import type { VercelRequest, VercelResponse } from '@vercel/node'
 
-import { notificarLead } from '../lib/email'
+// import { notificarLead } from '../lib/email'
+import { Resend } from 'resend'
 
 const LUVIK_URL = 'https://services.luvik.com.br/api/v1/contacts'
 const EMAIL_REGEX = /^[^\s@]+@[^\s@]+\.[^\s@]+$/
@@ -64,6 +65,76 @@ async function registrarNoLuvik(dados: Dados, apiKey: string): Promise<boolean> 
     } catch (erro) {
         console.error('Falha de conexão com o Luvik', erro)
         return false
+    }
+}
+
+const DESTINO_NOTIFICACAO = 'acsales.pr@gmail.com'
+const REMETENTE = 'Site GC Solar <onboarding@resend.dev>'
+
+function escapar(valor: string): string {
+    return valor
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+}
+
+async function notificarLead(dados: Dados): Promise<void> {
+    const chave = process.env.API_KEY_EMAIL
+
+    if (!chave) {
+        console.error('[email] API_KEY_EMAIL ausente neste ambiente')
+        return
+    }
+
+    const resend = new Resend(chave)
+
+    const linhas: Array<[string, string]> = [
+        ['Nome', dados.nome],
+        ['E-mail', dados.email],
+        ['Telefone', dados.telefone],
+        ['Consumo médio', `${dados.consumo} kWh`],
+        ['Distribuidora', dados.distribuidora],
+        ['Padrão de entrada', dados.padraoEntrada],
+        ['Cidade/UF', `${dados.cidade}/${dados.estado}`],
+        ['CEP', dados.cep],
+    ]
+
+    const html = `
+        <h2>Nova solicitação de orçamento</h2>
+        <table cellpadding="6" style="border-collapse:collapse;font-family:sans-serif;font-size:14px">
+            ${linhas
+            .map(
+                ([rotulo, valor]) =>
+                    `<tr><td style="border-bottom:1px solid #eee;color:#666">${escapar(rotulo)}</td>` +
+                    `<td style="border-bottom:1px solid #eee"><strong>${escapar(valor)}</strong></td></tr>`,
+            )
+            .join('')}
+        </table>
+        <p style="font-family:sans-serif;font-size:12px;color:#888">
+            Consentimento LGPD registrado em ${new Date().toISOString()}.
+        </p>
+    `
+
+    try {
+        console.log('[email] enviando para', DESTINO_NOTIFICACAO)
+
+        const { data, error } = await resend.emails.send({
+            from: REMETENTE,
+            to: [DESTINO_NOTIFICACAO],
+            replyTo: dados.email,
+            subject: `Novo orçamento — ${dados.nome} (${dados.cidade}/${dados.estado})`,
+            html,
+        })
+
+        if (error) {
+            console.error('[email] Resend recusou:', JSON.stringify(error))
+            return
+        }
+
+        console.log('[email] enviado, id =', data?.id)
+    } catch (erro) {
+        console.error('[email] exceção no envio:', erro)
     }
 }
 
