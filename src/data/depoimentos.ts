@@ -15,11 +15,23 @@ export type ResumoAvaliacoes = {
     atualizadoEm: string
 }
 
+/*
 export const resumoAvaliacoes: ResumoAvaliacoes = {
     nota: 5,
     total: 51,
     perfilUrl:
         'https://www.google.com/maps/place/GC+SOLAR+CIANORTE/@-23.6556937,-52.6254045,15z',
+    atualizadoEm: '2026-12',
+}
+*/
+
+export const resumoAvaliacoes: ResumoAvaliacoes = {
+    nota: 5,
+    total: 51,
+    // URL integral do perfil. NÃO remover os trechos "!1s0x..." (identificador do
+    // local) nem o "data=!4m...": sem eles o Maps abre o mapa sem o painel.
+    perfilUrl:
+        'https://www.google.com/maps/place/GC+SOLAR+CIANORTE/@-23.6556937,-52.6254045,15z/data=!4m10!1m2!2m1!1ssolar!3m6!1s0x94ed5b256c8d553b:0xb5e362e299a3e403!8m2!3d-23.6556937!4d-52.6147106!15sCgVzb2xhcloHIgVzb2xhcpIBFHNvbGFyX2VuZXJneV9jb21wYW55mgFEQ2k5RFFVbFJRVU52WkVOb2RIbGpSamx2VDJ4S1NWbFZhRTVhTVd4M1RrZDBhR05YTVZsU1NGWXpXa1JvV0ZveVl4QULgAQD6AQQIABAo!16s%2Fg%2F11nc4qwlbc?hl=pt_br',
     atualizadoEm: '2026-12',
 }
 
