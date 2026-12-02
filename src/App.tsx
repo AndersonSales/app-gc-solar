@@ -32,8 +32,6 @@ import Servicos from './components/sections/Servicos'
 import Sobre from './components/sections/Sobre'
 import FloatingActions from './components/ui/FloatingActions'
 
-import WhatsappButton from './components/ui/WhatsappButton'
-
 export default function App() {
   return (
     <div className="flex min-h-screen flex-col bg-white">
@@ -53,7 +51,7 @@ export default function App() {
         <Depoimentos />
         <Contato />
         <Footer />
-        <FloatingActions />        
+        <FloatingActions />
       </main>
     </div>
   )
