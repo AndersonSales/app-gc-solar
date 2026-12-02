@@ -24,6 +24,9 @@ function escapar(valor: string): string {
 }
 
 export async function notificarLead(dados: DadosLead): Promise<void> {
+
+    console.log('Enviando notificação de lead por e-mail...')
+
     const chave = process.env.API_KEY_EMAIL
 
     if (!chave) {
