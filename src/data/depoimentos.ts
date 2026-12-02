@@ -31,7 +31,7 @@ export const resumoAvaliacoes: ResumoAvaliacoes = {
     // URL integral do perfil. NÃO remover os trechos "!1s0x..." (identificador do
     // local) nem o "data=!4m...": sem eles o Maps abre o mapa sem o painel.
     perfilUrl:
-        'https://www.google.com/maps/place/GC+SOLAR+CIANORTE/@-23.6556937,-52.6254045,15z/data=!4m10!1m2!2m1!1ssolar!3m6!1s0x94ed5b256c8d553b:0xb5e362e299a3e403!8m2!3d-23.6556937!4d-52.6147106!15sCgVzb2xhcloHIgVzb2xhcpIBFHNvbGFyX2VuZXJneV9jb21wYW55mgFEQ2k5RFFVbFJRVU52WkVOb2RIbGpSamx2VDJ4S1NWbFZhRTVhTVd4M1RrZDBhR05YTVZsU1NGWXpXa1JvV0ZveVl4QULgAQD6AQQIABAo!16s%2Fg%2F11nc4qwlbc?hl=pt_br',
+        'https://www.google.com/maps/place/GC+SOLAR+CIANORTE/@-23.6556888,-52.6172855,858m/data=!3m1!1e3!4m12!1m5!8m4!1e1!2s118178589791132919887!3m1!1e1!3m5!1s0x94ed5b256c8d553b:0xb5e362e299a3e403!8m2!3d-23.6556937!4d-52.6147106!16s%2Fg%2F11nc4qwlbc?hl=pt-BR&entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D',
     atualizadoEm: '2026-12',
 }
 
