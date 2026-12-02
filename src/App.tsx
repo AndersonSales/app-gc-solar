@@ -30,6 +30,8 @@ import Orcamento from './components/sections/Orcamento'
 import Servicos from './components/sections/Servicos'
 import Sobre from './components/sections/Sobre'
 
+import WhatsappButton from './components/ui/WhatsappButton'
+
 export default function App() {
   return (
     <div className="flex min-h-screen flex-col bg-white">
@@ -48,6 +50,7 @@ export default function App() {
         <Servicos />
         <Depoimentos />
         <Contato />
+        <WhatsappButton />
       </main>
     </div>
   )
