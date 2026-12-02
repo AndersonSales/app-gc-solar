@@ -23,6 +23,7 @@ export default function Home() {
   */
 // src/App.tsx
 // src/App.tsx
+import Footer from './components/Footer'
 import Header from './components/Header'
 import Contato from './components/sections/Contato'
 import Depoimentos from './components/sections/Depoimentos'
@@ -50,6 +51,7 @@ export default function App() {
         <Servicos />
         <Depoimentos />
         <Contato />
+        <Footer />
         <WhatsappButton />
       </main>
     </div>
