@@ -20,7 +20,7 @@ export default function Depoimentos() {
 // novo codigo:
 import { useEffect, useState } from 'react'
 import { DEPOIMENTOS_MANUAIS, type Depoimento } from '../../data/depoimentos'
-import './depoimentos.css'
+import '../depoimentos.css'
 
 type Resposta = {
     nota: number | null
