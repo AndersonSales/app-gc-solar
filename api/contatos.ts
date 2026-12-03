@@ -68,7 +68,8 @@ async function registrarNoLuvik(dados: Dados, apiKey: string): Promise<boolean> 
     }
 }
 
-const DESTINO_NOTIFICACAO = 'acsales.pr@gmail.com'
+//const DESTINO_NOTIFICACAO = 'acsales.pr@gmail.com'
+const DESTINO_NOTIFICACAO = 'gcsolar.cia@gmail.com'
 const REMETENTE = 'Site GC Solar <onboarding@resend.dev>'
 
 function escapar(valor: string): string {
