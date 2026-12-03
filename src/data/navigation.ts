@@ -3,5 +3,5 @@ export const navigation = [
     { label: 'ORÇAMENTO', href: '/#orcamento' },
     { label: 'SERVIÇOS', href: '/#servicos' },
     { label: 'DEPOIMENTOS', href: '/#depoimentos' },
-    { label: 'CONTATO', href: '/#contato' },
+    //{ label: 'CONTATO', href: '/#contato' },
 ]
