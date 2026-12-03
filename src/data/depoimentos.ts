@@ -88,4 +88,11 @@ export const videosDepoimentos: DepoimentoVideo[] = [
         poster: '/videos/depoimento-02.jpg',
         descricao: 'Depoimento de cliente da GC Solar sobre o atendimento e a economia.',
     },
+    {
+        id: 'video-03',
+        src: '/videos/depoimento-03.mp4',
+        poster: '/videos/depoimento-03.jpg',
+        descricao: 'Depoimento de cliente da GC Solar sobre o atendimento e a economia.',
+    },
+
 ]

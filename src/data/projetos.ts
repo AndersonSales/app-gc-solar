@@ -17,7 +17,7 @@ const ARQUIVOS = [
     'projeto-02',
     'projeto-03',
     'projeto-04',
-    'projeto-05',
+    //'projeto-05',
 ] as const
 
 export const projetos: Projeto[] = ARQUIVOS.map((base) => ({
