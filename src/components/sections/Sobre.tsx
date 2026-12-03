@@ -1,7 +1,7 @@
 const sobre = {
-    titulo: 'Energia solar com confiança e qualidade',
+    titulo: 'Conheça mais sobre a GC SOLAR',
     paragrafos: [
-        'GC Solar é uma empresa especializada em soluções de energia solar fotovoltaica e investimentos em energia sustentável.Atuamos oferecendo projetos completos e personalizados para residências, comércios e indústrias unindo economia, eficiência energética e excelente retorno financeiro.',
+        'A GC Solar é uma empresa especializada em soluções de energia solar fotovoltaica e investimentos em energia sustentável. Atuamos oferecendo projetos completos e personalizados para residências, comércios e indústrias unindo economia, eficiência energética e excelente retorno financeiro.',
         'Nosso trabalho vai além da geração de energia: ajudamos nossos clientes a enxergarem a energia solar como um investimento seguro, rentável e sustentável, proporcionando redução significativa na conta de energia, valorização do imóvel e previsibilidade financeira a longo prazo.Trabalhamos com transparência, qualidade e acompanhamento em todas as etapas do projeto',
     ],
     pilares: [
@@ -47,7 +47,7 @@ export default function Sobre() {
             <div className="absolute inset-0 hidden bg-gradient-to-r from-white/90 via-white/75 to-white/20 md:block" />
 
             <div className="relative mx-auto max-w-5xl text-center">
-                <p className="text-sm font-semibold uppercase tracking-wider text-brand-700">Sobre a GC Solar</p>
+                <p className="text-sm font-semibold uppercase tracking-wider text-brand-700">GC Solar</p>
                 <h2 className="mx-auto mt-3 max-w-2xl text-3xl font-bold text-gray-900 md:text-4xl">{sobre.titulo}</h2>
 
                 <div className="mx-auto mt-6 max-w-2xl space-y-4 text-lg text-gray-700">
