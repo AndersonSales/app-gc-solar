@@ -107,7 +107,7 @@ export default function Footer() {
             <div className="mx-auto max-w-5xl">
                 <div className="grid gap-10 md:grid-cols-2">
                     <div>
-                        <p className="text-lg font-bold text-white">GC Solar Cia</p>
+                        <p className="text-lg font-bold text-white">GC SOLAR</p>
                         <p className="mt-3 max-w-sm text-sm leading-relaxed text-gray-400">
                             Energia solar para residências, comércios e propriedades rurais em
                             Cianorte e região. Projeto, instalação e homologação.

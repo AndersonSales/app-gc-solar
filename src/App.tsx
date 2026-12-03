@@ -25,7 +25,7 @@ export default function Home() {
 // src/App.tsx
 import Footer from './components/Footer'
 import Header from './components/Header'
-import Contato from './components/sections/Contato'
+// import Contato from './components/sections/Contato'
 import Depoimentos from './components/sections/Depoimentos'
 import Orcamento from './components/sections/Orcamento'
 import Servicos from './components/sections/Servicos'
@@ -49,7 +49,6 @@ export default function App() {
         <Orcamento />
         <Servicos />
         <Depoimentos />
-        <Contato />
         <Footer />
         <FloatingActions />
       </main>
