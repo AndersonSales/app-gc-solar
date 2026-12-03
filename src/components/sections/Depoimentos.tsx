@@ -19,9 +19,12 @@ export default function Depoimentos() {
 */
 
 // src/components/sections/Depoimentos.tsx
-import { depoimentos, resumoAvaliacoes } from '../../data/depoimentos'
+import { depoimentos, resumoAvaliacoes, videosDepoimentos } from '../../data/depoimentos'
 import DepoimentoCard from '../ui/DepoimentoCard'
 import RatingStars from '../ui/RatingStars'
+
+import DepoimentoVideo from '../ui/DepoimentoVideo'
+//import { depoimentos, resumoAvaliacoes, videosDepoimentos } from '../../data/depoimentos'
 
 const MESES = [
     'janeiro',
@@ -113,6 +116,23 @@ export default function Depoimentos() {
                                 href={perfilUrl}
                             />
                         ))}
+                    </div>
+                )}
+
+                {videosDepoimentos.length > 0 && (
+                    <div className="mt-14">
+                        <h3
+                            id="depoimentos-video-titulo"
+                            className="text-center text-xl font-bold text-gray-900"
+                        >
+                            Depoimentos em vídeo
+                        </h3>
+
+                        <div className="mx-auto mt-6 grid max-w-2xl grid-cols-2 gap-4 sm:gap-6">
+                            {videosDepoimentos.map((video) => (
+                                <DepoimentoVideo key={video.id} video={video} />
+                            ))}
+                        </div>
                     </div>
                 )}
 

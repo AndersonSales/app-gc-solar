@@ -62,3 +62,30 @@ export const depoimentos: Depoimento[] = [
         texto: 'Referência no mercado de energia solar.',
     },
 ]
+
+// adicione ao final de src/data/depoimentos.ts
+
+export type DepoimentoVideo = {
+    id: string
+    /** Caminho relativo a public/. */
+    src: string
+    /** Poster extraído do primeiro frame do vídeo. */
+    poster: string
+    /** Descrição para leitores de tela. Descreva quem fala e o assunto. */
+    descricao: string
+}
+
+export const videosDepoimentos: DepoimentoVideo[] = [
+    {
+        id: 'video-01',
+        src: '/videos/depoimento-01.mp4',
+        poster: '/videos/depoimento-01.jpg',
+        descricao: 'Depoimento de cliente da GC Solar sobre a instalação do sistema.',
+    },
+    {
+        id: 'video-02',
+        src: '/videos/depoimento-02.mp4',
+        poster: '/videos/depoimento-02.jpg',
+        descricao: 'Depoimento de cliente da GC Solar sobre o atendimento e a economia.',
+    },
+]
