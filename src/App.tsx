@@ -31,6 +31,7 @@ import Orcamento from './components/sections/Orcamento'
 import Servicos from './components/sections/Servicos'
 import Sobre from './components/sections/Sobre'
 import FloatingActions from './components/ui/FloatingActions'
+import Projetos from './components/sections/Projetos'
 
 export default function App() {
   return (
@@ -46,6 +47,7 @@ export default function App() {
 
       <main id="conteudo" className="flex-1">
         <Sobre />
+        <Projetos />
         <Orcamento />
         <Servicos />
         <Depoimentos />
