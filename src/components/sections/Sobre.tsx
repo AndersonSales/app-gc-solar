@@ -1,8 +1,8 @@
 const sobre = {
     titulo: 'Energia solar com confiança e qualidade',
     paragrafos: [
-        'A GC Solar oferece soluções de energia solar para ajudar pessoas e empresas a gerar a própria energia.',
-        'Acompanhamos cada etapa do projeto, da avaliação inicial à instalação, com foco em eficiência e atendimento próximo.',
+        'GC Solar é uma empresa especializada em soluções de energia solar fotovoltaica e investimentos em energia sustentável.Atuamos oferecendo projetos completos e personalizados para residências, comércios e indústrias unindo economia, eficiência energética e excelente retorno financeiro.',
+        'Nosso trabalho vai além da geração de energia: ajudamos nossos clientes a enxergarem a energia solar como um investimento seguro, rentável e sustentável, proporcionando redução significativa na conta de energia, valorização do imóvel e previsibilidade financeira a longo prazo.Trabalhamos com transparência, qualidade e acompanhamento em todas as etapas do projeto',
     ],
     pilares: [
         {
