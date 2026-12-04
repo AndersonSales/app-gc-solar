@@ -86,7 +86,7 @@ export default function Depoimentos() {
                         href={perfilUrl}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="inline-flex w-fit items-center gap-1.5 rounded-lg text-sm font-semibold text-brand-700 underline-offset-4 hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500 focus-visible:ring-offset-2"
+                        className="inline-flex w-fit items-center gap-1.5 rounded-lg text-sm font-semibold text-sky-700 underline-offset-4 hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500 focus-visible:ring-offset-2"
                     >
                         Ver todas as avaliações no Google
                         <svg
@@ -123,7 +123,7 @@ export default function Depoimentos() {
                     <div className="mt-14">
                         <h3
                             id="depoimentos-video-titulo"
-                            className="text-center text-xl font-bold text-gray-900"
+                            className="text-center text-xl font-bold text-sky-700"
                         >
                             Depoimentos em vídeo
                         </h3>

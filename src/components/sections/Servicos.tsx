@@ -24,7 +24,7 @@ const servicos = [
         descricao: 'Inspeção, diagnóstico e manutenção de sistemas fotovoltaicos, identificando possíveis falhas e garantindo o funcionamento adequado dos equipamentos.',
     },
     {
-        titulo: 'Projetos e homologação junto à concessionária:',
+        titulo: 'Projetos e homologação junto à concessionária',
         descricao: 'Elaboração de projetos técnicos, dimensionamento de sistemas, documentação e acompanhamento do processo de homologação junto à concessionária de energia.',
     },
     {
@@ -51,7 +51,7 @@ export default function Servicos() {
                 <div className="mt-10 grid gap-6 md:grid-cols-2">
                     {servicos.map((servico) => (
                         <article key={servico.titulo} className="rounded-2xl bg-white p-8 shadow-sm">
-                            <h3 className="text-xl font-semibold text-brand-700">{servico.titulo}</h3>
+                            <h3 className="text-xl font-semibold text-sky-700">{servico.titulo}</h3>
                             <p className="mt-3 text-gray-600">{servico.descricao}</p>
                         </article>
                     ))}
