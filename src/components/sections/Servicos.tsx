@@ -45,13 +45,13 @@ export default function Servicos() {
     return (
         <section id="servicos" className="scroll-mt-24 bg-brand-50 px-6 py-20">
             <div className="mx-auto max-w-5xl">
-                <p className="text-sm font-semibold uppercase tracking-wider text-brand-700"></p>
-                <h2 className="mt-3 text-3xl font-bold text-gray-900 md:text-4xl">Nossos serviços – GC Solar</h2>
+                <p className="text-sm font-semibold uppercase tracking-wider text-indigo-900"></p>
+                <h2 className="mt-3 text-3xl font-bold text-gray-900 md:text-4xl">Nossos serviços</h2>
 
                 <div className="mt-10 grid gap-6 md:grid-cols-2">
                     {servicos.map((servico) => (
                         <article key={servico.titulo} className="rounded-2xl bg-white p-8 shadow-sm">
-                            <h3 className="text-xl font-semibold text-sky-700">{servico.titulo}</h3>
+                            <h3 className="text-xl font-semibold text-indigo-900">{servico.titulo}</h3>
                             <p className="mt-3 text-gray-600">{servico.descricao}</p>
                         </article>
                     ))}

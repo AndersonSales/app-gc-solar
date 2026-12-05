@@ -20,7 +20,7 @@ export default function Projetos() {
             className="scroll-mt-24 bg-gray-50 px-6 py-20"
         >
             <div className="mx-auto max-w-5xl">
-                <p className="text-sm font-semibold uppercase tracking-wider text-gray-600">
+                <p className="text-sm font-semibold uppercase tracking-wider text-indigo-900">
                     Projetos
                 </p>
                 <h2

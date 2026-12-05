@@ -59,7 +59,7 @@ export default function Depoimentos() {
             className="scroll-mt-24 bg-white px-6 py-20"
         >
             <div className="mx-auto max-w-5xl">
-                <p className="text-sm font-semibold uppercase tracking-wider text-brand-700">
+                <p className="text-sm font-semibold uppercase tracking-wider text-indigo-900">
                     Depoimentos
                 </p>
                 <h2
@@ -86,7 +86,7 @@ export default function Depoimentos() {
                         href={perfilUrl}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="inline-flex w-fit items-center gap-1.5 rounded-lg text-sm font-semibold text-sky-700 underline-offset-4 hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500 focus-visible:ring-offset-2"
+                        className="inline-flex w-fit items-center gap-1.5 rounded-lg text-sm font-semibold text-indigo-900 underline-offset-4 hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500 focus-visible:ring-offset-2"
                     >
                         Ver todas as avaliações no Google
                         <svg
@@ -123,7 +123,7 @@ export default function Depoimentos() {
                     <div className="mt-14">
                         <h3
                             id="depoimentos-video-titulo"
-                            className="text-center text-xl font-bold text-sky-700"
+                            className="text-center text-xl font-bold text-indigo-900"
                         >
                             Depoimentos em vídeo
                         </h3>
