@@ -56,20 +56,20 @@ export default function Depoimentos() {
         <section
             id="depoimentos"
             aria-labelledby="depoimentos-titulo"
-            className="scroll-mt-24 px-6 py-20"
+            className="scroll-mt-24 bg-white px-6 py-20"
         >
             <div className="mx-auto max-w-5xl">
-                <p className="text-sm font-semibold uppercase tracking-wider text-indigo-100">
+                <p className="text-sm font-semibold uppercase tracking-wider text-brand-700">
                     Depoimentos
                 </p>
                 <h2
                     id="depoimentos-titulo"
-                    className="mt-3 text-3xl font-bold text-white md:text-4xl"
+                    className="mt-3 text-3xl font-bold text-gray-900 md:text-4xl"
                 >
                     O que dizem nossos clientes
                 </h2>
 
-                <div className="mt-8 flex flex-col gap-5 rounded-2xl border border-white/20 bg-white p-6 shadow-sm sm:flex-row sm:items-center sm:justify-between">
+                <div className="mt-8 flex flex-col gap-5 rounded-2xl border border-gray-200 bg-gray-50 p-6 sm:flex-row sm:items-center sm:justify-between">
                     <div className="flex items-center gap-4">
                         <span className="text-4xl font-bold leading-none text-gray-900">
                             {notaFormatada}
@@ -86,7 +86,7 @@ export default function Depoimentos() {
                         href={perfilUrl}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="inline-flex w-fit items-center gap-1.5 rounded-lg text-sm font-semibold text-indigo-900 underline-offset-4 hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500 focus-visible:ring-offset-2"
+                        className="inline-flex w-fit items-center gap-1.5 rounded-lg text-sm font-semibold text-sky-700 underline-offset-4 hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500 focus-visible:ring-offset-2"
                     >
                         Ver todas as avaliações no Google
                         <svg
@@ -123,7 +123,7 @@ export default function Depoimentos() {
                     <div className="mt-14">
                         <h3
                             id="depoimentos-video-titulo"
-                            className="text-center text-xl font-bold text-white"
+                            className="text-center text-xl font-bold text-sky-700"
                         >
                             Depoimentos em vídeo
                         </h3>
@@ -136,7 +136,7 @@ export default function Depoimentos() {
                     </div>
                 )}
 
-                <p className="mt-6 text-xs leading-relaxed text-white/70">
+                <p className="mt-6 text-xs leading-relaxed text-gray-500">
                     Trechos de avaliações públicas do perfil da GC Solar no Google. Nota e total de
                     avaliações conferidos em {formatarReferencia(atualizadoEm)}. Consulte o perfil
                     para ler os textos integrais.

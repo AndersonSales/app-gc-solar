@@ -5,7 +5,7 @@ export default function Header() {
     const [menuAberto, setMenuAberto] = useState(false)
 
     return (
-        <header className="sticky top-0 z-50 border-b border-white/20 bg-indigo-500/95 backdrop-blur">
+        <header className="sticky top-0 z-50 border-b border-gray-200 bg-white/95 backdrop-blur">
             <div className="mx-auto flex max-w-5xl items-center justify-between px-6 py-3">
                 <a href="#" aria-label="GC Solar - Início" className="flex items-center">
                     <img
@@ -24,7 +24,7 @@ export default function Header() {
                             <li key={item.href}>
                                 <a
                                     href={item.href}
-                                    className="text-sm font-semibold tracking-wide text-white/90 transition hover:text-white focus:outline-none focus-visible:ring-2 focus-visible:ring-white"
+                                    className="text-sm font-semibold tracking-wide text-gray-700 transition hover:text-brand-700 focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-500"
                                 >
                                     {item.label}
                                 </a>
@@ -39,7 +39,7 @@ export default function Header() {
                     onClick={() => setMenuAberto((aberto) => !aberto)}
                     aria-expanded={menuAberto}
                     aria-controls="menu-mobile"
-                    className="rounded-lg border border-white/40 px-4 py-2 text-sm font-semibold text-white md:hidden focus:outline-none focus-visible:ring-2 focus-visible:ring-white"
+                    className="rounded-lg border border-gray-300 px-4 py-2 text-sm font-semibold text-gray-700 md:hidden focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-500"
                 >
                     {menuAberto ? 'Fechar' : 'Menu'}
                 </button>
@@ -47,14 +47,14 @@ export default function Header() {
 
             {/* Menu para celular */}
             {menuAberto && (
-                <nav id="menu-mobile" aria-label="Menu principal" className="border-t border-white/20 md:hidden">
+                <nav id="menu-mobile" aria-label="Menu principal" className="border-t border-gray-200 md:hidden">
                     <ul className="flex flex-col px-6 py-2">
                         {navigation.map((item) => (
                             <li key={item.href}>
                                 <a
                                     href={item.href}
                                     onClick={() => setMenuAberto(false)}
-                                    className="block py-3 text-base font-semibold text-white/90 hover:text-white"
+                                    className="block py-3 text-base font-semibold text-gray-700 hover:text-brand-700"
                                 >
                                     {item.label}
                                 </a>

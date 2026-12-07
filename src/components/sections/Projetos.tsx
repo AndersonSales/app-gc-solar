@@ -17,19 +17,19 @@ export default function Projetos() {
         <section
             id="projetos"
             aria-labelledby="projetos-titulo"
-            className="scroll-mt-24 px-6 py-20"
+            className="scroll-mt-24 bg-gray-50 px-6 py-20"
         >
             <div className="mx-auto max-w-5xl">
-                <p className="text-sm font-semibold uppercase tracking-wider text-indigo-100">
+                <p className="text-sm font-semibold uppercase tracking-wider text-gray-600">
                     Projetos
                 </p>
                 <h2
                     id="projetos-titulo"
-                    className="mt-3 text-3xl font-bold text-white md:text-4xl"
+                    className="mt-3 text-3xl font-bold text-gray-900 md:text-4xl"
                 >
                     Obras que já saíram do papel
                 </h2>
-                <p className="mt-4 max-w-xl text-base leading-relaxed text-white/80">
+                <p className="mt-4 max-w-xl text-base leading-relaxed text-gray-600">
                     Instalações realizadas pela GC Solar em Cianorte e região. Toque em um
                     vídeo para assistir.
                 </p>
