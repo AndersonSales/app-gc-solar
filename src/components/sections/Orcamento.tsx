@@ -86,7 +86,7 @@ export default function Orcamento() {
     }
 
     return (
-        <section id="orcamento" className="bg-sky-200 px-4 py-16">
+        <section id="orcamento" className="bg-indigo-500 px-4 py-16">
             <div className="mx-auto max-w-5xl">
                 <div className="text-center">
                     <h2 className="text-3xl font-bold text-slate-900">Solicite um orçamento</h2>
