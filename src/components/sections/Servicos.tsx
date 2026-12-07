@@ -43,7 +43,7 @@ const servicos = [
 
 export default function Servicos() {
     return (
-        <section id="servicos" className="scroll-mt-24 bg-brand-50 px-6 py-20">
+        <section id="servicos" className="scroll-mt-24 bg-brand-200 px-6 py-20">
             <div className="mx-auto max-w-5xl">
                 <p className="text-sm font-semibold uppercase tracking-wider text-indigo-900"></p>
                 <h2 className="mt-3 text-3xl font-bold text-gray-900 md:text-4xl">Nossos serviços</h2>
