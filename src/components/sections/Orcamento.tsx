@@ -74,10 +74,10 @@ export default function Orcamento() {
 
     if (enviado) {
         return (
-            <section id="orcamento" className="bg-white px-4 py-16">
+            <section id="orcamento" className="px-4 py-16">
                 <div className="mx-auto max-w-3xl text-center">
-                    <h2 className="text-3xl font-bold text-slate-900">Solicite um orçamento</h2>
-                    <p className="mt-4 text-lg text-slate-600">
+                    <h2 className="text-3xl font-bold text-white">Solicite um orçamento</h2>
+                    <p className="mt-4 text-lg text-white/85">
                         Recebemos seus dados. Nossa equipe entrará em contato em breve.
                     </p>
                 </div>
@@ -86,11 +86,11 @@ export default function Orcamento() {
     }
 
     return (
-        <section id="orcamento" className="bg-indigo-500 px-4 py-16">
+        <section id="orcamento" className="px-4 py-16">
             <div className="mx-auto max-w-5xl">
                 <div className="text-center">
-                    <h2 className="text-3xl font-bold text-slate-900">Solicite um orçamento</h2>
-                    <p className="mt-3 text-slate-600">
+                    <h2 className="text-3xl font-bold text-white">Solicite um orçamento</h2>
+                    <p className="mt-3 text-white/85">
                         Faça sua simulação de economia com a GC Solar em Cianorte e região.
                     </p>
                 </div>

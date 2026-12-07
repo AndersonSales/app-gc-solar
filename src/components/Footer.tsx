@@ -80,7 +80,7 @@ function IconeEndereco() {
 // --- Item reutilizável ---
 
 const CLASSE_LINK =
-    'underline-offset-4 hover:text-white hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/60 focus-visible:ring-offset-2 focus-visible:ring-offset-gray-900 rounded'
+    'underline-offset-4 hover:text-white hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/60 focus-visible:ring-offset-2 focus-visible:ring-offset-indigo-500 rounded'
 
 function ItemContato({
     icone,
@@ -91,8 +91,8 @@ function ItemContato({
 }) {
     return (
         <li className="flex items-start gap-3">
-            <span className="mt-0.5 text-gray-400">{icone}</span>
-            <span className="text-sm leading-relaxed text-gray-300">{children}</span>
+            <span className="mt-0.5 text-white/70">{icone}</span>
+            <span className="text-sm leading-relaxed text-white/85">{children}</span>
         </li>
     )
 }
@@ -103,12 +103,12 @@ export default function Footer() {
     const ano = new Date().getFullYear()
 
     return (
-        <footer className="bg-gray-900 px-6 pb-44 pt-14 text-gray-300 sm:pb-36">
+        <footer className="px-6 pb-44 pt-14 text-white/85 sm:pb-36">
             <div className="mx-auto max-w-5xl">
                 <div className="grid gap-10 md:grid-cols-2">
                     <div>
                         <p className="text-lg font-bold text-white">GC SOLAR</p>
-                        <p className="mt-3 max-w-sm text-sm leading-relaxed text-gray-400">
+                        <p className="mt-3 max-w-sm text-sm leading-relaxed text-white/75">
                             Energia solar para residências, comércios e propriedades rurais em
                             Cianorte e região. Projeto, instalação e homologação.
                         </p>
@@ -163,8 +163,8 @@ export default function Footer() {
                     </div>
                 </div>
 
-                <div className="mt-12 border-t border-white/10 pt-6">
-                    <p className="text-xs text-gray-500">
+                <div className="mt-12 border-t border-white/20 pt-6">
+                    <p className="text-xs text-white/65">
                         © {ano} GC Solar Cia. Todos os direitos reservados.
                     </p>
                 </div>
